@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video HTML dengan Style</title>
+  <style>
+    @font-face {
+    font-family: " Kopi Senja Script";
+    src: url('../font/Kopi Senja Script.otf'); 
+    }
+    body {
+      font-family: "Kopi Senja Script";
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .video-container {
+      text-align: center;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    video {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+    }
+    h1 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="video-container">
+    <h1>Video Example</h1>
+    <video controls>
+      <source src="c:\Users\alhal\Videos\Captures\RACING MASTER 2025-09-13 03-45-37.mp4" type="video/mp4">
+      Browser Anda tidak mendukung video HTML5.
+    </video>
+  </div>
+</body>
+</html>

@@ -1,0 +1,173 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Custom Font */
+@font-face {
+  font-family: "Kopi Senja Script";
+  src: url('../font/Kopi Senja Script.otf');
+}
+
+/* Global Style */
+body {
+  background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(202,248,255,1) 0%, rgba(186,204,227,1) 51.2%, rgba(117,144,179,1) 100.1% );
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  width: 1140px;
+  max-width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  height: 50px;
+  position: relative; /* tambahkan ini */
+  z-index: 10;        /* dan ini */
+}
+
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Navigation Links (Buttons Style) */
+/* Navigation - Minimalist Style */
+header nav {
+  display: flex;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+header nav a {
+  position: relative;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+header nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #848484;
+  transition: width 0.3s ease;
+}
+
+header nav a:hover {
+  color: #7f807f;
+}
+
+header nav a:hover::after {
+  width: 100%;
+}
+
+
+/* Carousel Wrapper */
+.video-wrapper {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.carousel {
+  position: relative;
+  height: 800px;
+  overflow: hidden;
+  margin-top: -50px;
+}
+
+.carousel .list {
+  position: absolute;
+  width: 1140px;
+  max-width: 90%;
+  height: 80%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.carousel .list .item {
+  position: absolute;
+  left: 0;
+  width: 70%;
+  height: 100%;
+  font-size: 15px;
+}
+
+.carousel .list .item img {
+  width: 45%;
+  position: absolute;
+  left: 100%;
+  top: 10%;
+  border-radius: 50px;
+}
+
+/* Item Intro */
+.carousel .list .item .introduce {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.carousel .list .item:nth-child(1) .introduce {
+  opacity: 1;
+  pointer-events: auto;
+  width: 400px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel .list .item .introduce .title {
+  font-size: 7em;
+  font-weight: 500;
+  line-height: 1em;
+  letter-spacing: -1px;
+  font-family: "Kopi Senja Script", cursive;
+}
+
+.carousel .list .item .introduce .topic {
+  font-size: 2em;
+  font-weight: 600;
+  letter-spacing: -2px;
+  line-height: 0.8;
+  margin-top: 5px;
+}
+
+.carousel .list .item .introduce .des {
+  font-size: small;
+  color: #5559;
+  margin-top: 10px;
+}
+
+/* Button Inside Carousel */
+.button {
+  font-family: 'Poppins', sans-serif;
+  margin-top: 1.2em;
+  border: none;
+  background-color: transparent;
+  font-weight: bold;
+  letter-spacing: 0;
+  transition: background 0.5s;
+}
+
+.carousel .list .item .introduce .seeMore:hover {
+  background: #e8e8e8;
+  border-radius: 10px;
+}
+
+/* Detail Section Hidden by Default */
+.carousel .list .item .detail {
+  opacity: 0;
+  pointer-events: none;
+}
